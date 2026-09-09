@@ -7,6 +7,10 @@
 <div>
   <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white">
   <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white">
+ 
+ <img src="https://img.shields.io/badge/FastApi-02569B?style=flat-square&logo=fastapi&logoColor=white">
+
+ <img src="https://img.shields.io/badge/Python-02569B?style=flat-square&logo=python&logoColor=white">
 <!--  <img src="https://img.shields.io/badge/Sqlite-02569B?style=flat-square&logo=sqlite&logoColor=white">
   <img src="https://img.shields.io/badge/Rx%20Dart-02569B?style=flat-square&logo=reactivex&logoColor=white">
   <img src="https://img.shields.io/badge/GraphQL-02569B?style=flat-square&logo=graphql&logoColor=white"> -->
